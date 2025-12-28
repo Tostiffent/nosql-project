@@ -1,0 +1,24 @@
+{
+  "name": "neo4j-faculty-student-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Graph-Based Faculty–Student Management System using Neo4j",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "NODE_ENV=development node src/server.js",
+    "start": "NODE_ENV=production node src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0",
+    "neo4j-driver": "^5.25.0"
+  }
+}
+
+
+
+
+
+
+
